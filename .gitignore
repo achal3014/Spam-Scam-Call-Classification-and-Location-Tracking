@@ -15,16 +15,6 @@ package-lock.json
 # Environment variables
 .env
 
-# Data and uploads (usually large or user-generated)
-data/
-uploads/
-
-# Static files (if generated or build artifacts)
-static/
-
-# Model files
-*.joblib
-*.pkl
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
