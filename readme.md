@@ -1,4 +1,4 @@
-```markdown
+
 # SpamDetect
 
 SpamDetect is a machine learning project designed to classify spam/scam calls and track their location. It combines audio transcription, natural language processing, and location tracking to provide insights into potentially fraudulent calls.  
@@ -85,7 +85,7 @@ This will start the Flask server and open the web interface in your browser.
 
 ## Author
 
-Project developed by **\[Your Name]**.
+Project developed by S Achal
 
 ```
 ```
